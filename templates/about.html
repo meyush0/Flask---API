@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Flask App</title>
+    <style>
+        /* ---------- Base Styles ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f9fafc;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* ---------- Header / Navbar ---------- */
+        header {
+            background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+            color: #fff;
+            padding: 20px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #1abc9c;
+        }
+
+        /* ---------- Hero Section ---------- */
+        .hero {
+            background: linear-gradient(135deg, #2980b9, #6dd5fa, #ffffff);
+            color: #fff;
+            padding: 100px 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero h2 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* ---------- About Section ---------- */
+        .about {
+            max-width: 1100px;
+            margin: 60px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .about h3 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: #203a43;
+        }
+
+        .about p {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        .features {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: #fff;
+            flex: 1;
+            min-width: 280px;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .card h4 {
+            color: #0f2027;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #666;
+        }
+
+        /* ---------- Footer ---------- */
+        footer {
+            background: #203a43;
+            color: #fff;
+            padding: 25px;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        footer p {
+            font-size: 0.9rem;
+            letter-spacing: 0.5px;
+        }
+
+        /* ---------- Responsive ---------- */
+        @media (max-width: 768px) {
+            .features {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav a {
+                margin: 10px;
+            }
+
+            .hero h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h1>FlaskCorp</h1>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/index">Index</a>
+            <a href="/about">About</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>About Our Flask Journey 🚀</h2>
+        <p>We build seamless web applications powered by Flask — combining simplicity, scalability, and clean design to bring ideas to life.</p>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <h3>Who We Are</h3>
+        <p>
+            FlaskCorp is a growing team of passionate developers and data enthusiasts dedicated to creating modern, scalable, and intelligent applications. 
+            Our goal is to make technology more intuitive and accessible for everyone.
+        </p>
+
+        <div class="features">
+            <div class="card">
+                <h4>💡 Innovation</h4>
+                <p>We constantly explore new technologies and frameworks to deliver cutting-edge solutions.</p>
+            </div>
+            <div class="card">
+                <h4>🧠 Expertise</h4>
+                <p>Our team brings deep experience in Flask, Python, ML, and cloud-based architectures.</p>
+            </div>
+            <div class="card">
+                <h4>🤝 Collaboration</h4>
+                <p>We believe in transparency, teamwork, and building meaningful connections with our clients.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 FlaskCorp. All Rights Reserved | Built with ❤️ at Jabalpur</p>
+    </footer>
+
+</body>
+</html>

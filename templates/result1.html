@@ -1,0 +1,20 @@
+<html>
+<h2>
+    Final results
+</h2>
+<body>
+
+    <table border=2>
+     {% for key,value in results.items() %}
+     <tr>
+        {# This is the Comment section #}
+        <th>{{ key }}</th>
+        <th>{{ value }}</t>
+
+    
+     </tr>
+     {% endfor %}
+    </table>
+
+</body>
+</html>

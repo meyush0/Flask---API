@@ -1,0 +1,26 @@
+so Flask is the lighweight python web framework which is used to create dynamic web pages.
+
+it is consists of :-
+1. WSGI - Web Server Gateway Interface
+2. Jinja 2 - Web Template Engine
+
+WSGI is the protocol which used as communication between the Web Server to the Web App wise-wersa based on the user Request.
+
+Web server where we deployed our web application so Req --> Web Server(AWS, Azure) ---> WSGI protocol ---> Web App
+
+Jinja 2 --> is use to integrate the web template or web page to the data scource which is i.e. SQL,MONGO DB,ML model, CSV
+
+
+## GET & POST (import the request from flask)
+this is the methods where in GET just simply use @app.route("/form",methods = ["GET","POST"])
+
+GET - method when we hit a url it will scrape all the things and give it to you 
+
+POST - Where ypu need to gevige information like if request.method == "POST" it can extract the name ans any other information which user is entering
+name = request.form['name'] we can just return it 
+
+API - when we say working with api thats means < Json >
+
+PUT - Methods --> Update the existing items
+
+DELETE - Methods --> Delete an item 
